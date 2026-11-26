@@ -52,7 +52,6 @@
 
             echo "<table>";
 
-            // Lettura delle intestazioni
             $intestazioni = fgetcsv($file, 0, ",", '"', "");
 
             echo "<tr>";
@@ -63,7 +62,6 @@
 
             echo "</tr>";
 
-            // Lettura dei dati
             while (($riga = fgetcsv($file, 0, ",", '"', "")) !== false) {
 
                 echo "<tr>";
@@ -77,7 +75,6 @@
 
             echo "</table>";
 
-            // Chiusura del file
             fclose($file);
 
         } else {
